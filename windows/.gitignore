@@ -1,0 +1,19 @@
+## .NET / Visual Studio build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+## Logs
+*.log
+
+## Native runtime DLLs that get copied in at build/publish time
+D3DCompiler_47_cor3.dll
+PenImc_cor3.dll
+PresentationNative_cor3.dll
+vcruntime140_cor3.dll
+wpfgfx_cor3.dll
+
+## Debug symbols
+*.pdb

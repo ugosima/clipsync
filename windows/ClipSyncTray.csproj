@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AssemblyName>ClipSyncTray</AssemblyName>
+    <RootNamespace>ClipSyncTray</RootNamespace>
+    <StartupObject>ClipSyncTray.Program</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- net8.0-windows generally exposes Microsoft.Win32.Registry via the
+         Windows Desktop SDK reference assemblies already, but pinning this
+         explicitly avoids any ambiguity about whether that's guaranteed -
+         it's a thin, safe compatibility package with no conflict risk. -->
+    <PackageReference Include="Microsoft.Win32.Registry" Version="5.0.0" />
+  </ItemGroup>
+
+</Project>
